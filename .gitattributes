@@ -1,0 +1,3 @@
+# byte for byte: these files are signed
+* text=auto
+/latest/** -text

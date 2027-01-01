@@ -1,0 +1,14 @@
+# Only our own work goes up. Everything else stays here: the signing key, backups of the game's files, textures, Valve's file.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE.txt
+!/DESIGN.md
+!/publish.ps1
+!/Publish.cmd
+!/mod/
+!/latest/
+!/installer/
+/mod/build/
+__pycache__/
